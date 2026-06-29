@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  /* Tons claros: Marfim e Marrom Madeira */
+  --background: #000000;
+  --foreground: #3E2723;
+  --accent-gold: #C6934B;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-gold: var(--accent-gold);
+  
+  /* Registra a fonte delicada no Tailwind */
+  --font-serif-delicate: "Cormorant Garamond", "Lumiare", serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Tons escuros: Ébano profundo e Ouro Velho */
+    --background: #120A07;
+    --foreground: #F4EBE1;
+    --accent-gold: #E5A93C;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* Aplica a fonte fina e elegante no corpo inteiro */
+  font-family: var(--font-serif-delicate);
+  font-weight: 300; /* Força o traço a ficar mais fino e delicado */
+  text-rendering: optimizeLegibility;
+}
